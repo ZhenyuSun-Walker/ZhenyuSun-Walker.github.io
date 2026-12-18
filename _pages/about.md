@@ -27,6 +27,8 @@ I'm also interested in **Generative World Model**, aiming at realize world under
 I believe the exploration above will pave the way for realizing **Multimodal Intelligence** and **Generalized Intelligence**.
 
 # 🔥 News {#news}
+- *2026.12*: [**ICLR'27**] &nbsp;🎉🎉 Our **HOME³: Multi-Room Geometry Estimation
+via Top-Down Guidance** has been accepted by ICLR 2027!
 - *2026.09*: &nbsp;🎉🎉 I will serve as a reviewer for WACV 2027.
 - *2026.09*: [**PR'26**] &nbsp; One paper [GarmentX: Autoregressive Parametric Representations for High-Fidelity 3D Garment Generation](https://arxiv.org/abs/2504.20409) has been accepted by Pattern Recongnition.
 - *2026.06*: [**TIP'26**] &nbsp;🎉🎉 Congrats that our [CGGS: Consistency-Augmented Geometric Gaussian Splatting for Ego-Centric 3D Scene Generation](https://cggs-26.github.io/cggs26/) has been accepted by Transactions on Image Processing (TIP, IF=15.3)！
