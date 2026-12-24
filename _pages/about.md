@@ -58,11 +58,13 @@ via Top-Down Guidance** has been accepted by ICLR 2027!
 <div class='paper-box'><div class='paper-box-image'><div><img src='/images/Publication/HOME3.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-HOME³: Multi-Room Geometry Estimation via Top-Down Guidance (Accepted by ICLR 2027)
+HOME³: Multi-Room Geometry Estimation via Top-Down Guidance 
+
+(Accepted by ICLR 2027)
 
 **Zhenyu Sun**, Yuanbo Xiangli $^\uparrow$
 
-Multi-room geometry estimation is challenging when walls separate sparse perspective observations and break visual correspondence. **HOME³** adapts 3D foundation models to incorporate an unposed top-down RGB render alongside these captures, providing global context for scene geometry and relative camera pose estimation.
+Multi-room geometry estimation is challenging when walls separate sparse perspective observations. **HOME³** adapts 3D foundation models to incorporate an unposed top-down RGB render alongside these captures, achieving accurate scene geometry and relative camera pose estimation.
 </div>
 </div>
 
