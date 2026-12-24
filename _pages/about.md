@@ -55,7 +55,7 @@ via Top-Down Guidance** has been accepted by ICLR 2027!
 
 # 📝 Publications {#publications}
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Accepted by ICLR 2027</div><img src='/images/Publication/CGGS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Accepted by ICLR 2027</div><img src='/images/Publication/HOME3.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [HOME³: Multi-Room Geometry Estimation via Top-Down Guidance]
