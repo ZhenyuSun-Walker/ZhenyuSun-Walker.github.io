@@ -20,11 +20,8 @@ I am currently a PhD student in the [School of Artificial Intelligence](https://
 Here is my [**CV**](/ZhenyuSun_CV.pdf) for specific information. 
 
 # Research {#research}
-My research so far has concentrated on **Next-Generation 3DV**, targeting robust, efficient, adaptive and physically plausible 3D reconstruction and generation. 
-
-I'm also interested in **Generative World Model**, aiming at realize world understanding, disambiguation, and prediction, with geometry and physics-based protocol.
-
-I believe the exploration above will pave the way for realizing **Multimodal Intelligence** and **Generalized Intelligence**.
+My research so far has concentrated on **Next-Generation 3D Vision**, targeting robust, efficient, adaptive and physically plausible 3D reconstruction and generation. 
+I believe the exploration above will pave the way for realizing **Generalized Multimodal and Physical Intelligence**.
 
 <!-- # 🔥 News {#news}
 - *2026.12*: [**ICLR'27**] &nbsp;🎉🎉 Our **HOME³: Multi-Room Geometry Estimation
