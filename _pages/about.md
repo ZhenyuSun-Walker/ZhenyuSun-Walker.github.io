@@ -26,7 +26,7 @@ I'm also interested in **Generative World Model**, aiming at realize world under
 
 I believe the exploration above will pave the way for realizing **Multimodal Intelligence** and **Generalized Intelligence**.
 
-# 🔥 News {#news}
+<!-- # 🔥 News {#news}
 - *2026.12*: [**ICLR'27**] &nbsp;🎉🎉 Our **HOME³: Multi-Room Geometry Estimation
 via Top-Down Guidance** has been accepted by ICLR 2027!
 - *2026.09*: &nbsp;🎉🎉 I will serve as a reviewer for WACV 2027.
@@ -50,80 +50,26 @@ via Top-Down Guidance** has been accepted by ICLR 2027!
 - *2023.12*: &nbsp;🎉🎉 I have won the **First Prize of Huawei ICT Competition Guangdong Division**! 
 - *2023.09*: &nbsp;🎉🎉 I am going to join _MPRG Lab_ of [Prof. Qi Liu](https://drliuqi.github.io/) at **SCUT**！
 - *2023.09*: &nbsp;🎉🎉 I have received the **Merit Student Honors, SCUT**.
-- *2022.09*: &nbsp;🎉🎉 I have been admitted to **South China University of Technology (SCUT)**!
+- *2022.09*: &nbsp;🎉🎉 I have been admitted to **South China University of Technology (SCUT)**! -->
 
 
 # 📝 Publications {#publications}
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2026</div><img src='/images/Publication/CGGS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Accepted by ICLR 2027</div><img src='/images/Publication/CGGS.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[CGGS: Consistency-Augmented Geometric Gaussian Splatting for Ego-Centric 3D Scene Generation](https://cggs-26.github.io/cggs26/)
+[HOME³: Multi-Room Geometry Estimation via Top-Down Guidance]
 
-**Zhenyu Sun**, Xiaohan Zhang, Qi Liu $^\uparrow$, Huan Wang $^\uparrow$
+**Zhenyu Sun**, Yuanbo Xiangli $^\uparrow$
 
-**CGGS** is proposed to produce text-to-3D scene generation under ego-centric settings. <!-- To alliviate cross-view inconsistency and enhance the  semantic alignment, we comprise our method with Ego-Centric Generator (a multi-vew latent diffusion model combined with consistency-augmented loss), Layout Decorator (a flow-based depth estomator), and Geometric Refiner (hierarchical 3DGS optimization combined with mutual information depth loss).  -->
-Our method surpasses previous counterparts in terms of semantic alignment, perceptual quality, and rendering fidelity when producing realistic, domain-free 3D scenes.
+Multi-room geometry estimation is challenging when walls separate sparse perspective observations and break visual correspondence. **HOME³** adapts 3D foundation models to incorporate an unposed top-down RGB render alongside these captures, providing global context for scene geometry and relative camera pose estimation.
 </div>
 </div>
 
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><img src='/images/Publication/Garment-X.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[GarmentX: Autoregressive Parametric Representations for High-Fidelity 3D Garment Generation](https://arxiv.org/pdf/2504.20409)
-
-Jingfeng Guo, Jinnan Chen, Weikai Chen, **Zhenyu Sun**, Lanjiong Li, Baozhu Zhao, Lingting Zhu, Xin Wang, Qi Liu $^\uparrow$
-
-**GarmentX** is an image-guided 3D garment generator that produces editable garment parameters, decodes valid sewing patterns,
-and simulates wearable 3D garments.
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='/images/Publication/Toy-GS.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Toy-GS: Assembling Local Gaussians for Precisely Rendering Large-Scale Free Camera Trajectories](https://arxiv.org/pdf/2412.10078v1)
-
-Xiaohan Zhang, **Zhenyu Sun**, Yukui Qiu, Junyan Su, Qi Liu $^\uparrow$
-
-To deal with the challenges in large-scale reconstrcution from free camera trajectories, we propose **Toy-GS**, a novel method that adaptively assembles local Gaussians to enhance rendering quality and reduce GPU memory usage .
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv 2024</div><img src='/images/Publication/Aerial-NeRF.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Aerial-NeRF: Adaptive Spatial Partitioning and Sampling for Large-Scale Aerial Rendering](https://arxiv.org/pdf/2405.06214)
-
-Xiaohan Zhang, Yukui Qiu, **Zhenyu Sun**, Qi Liu $^\uparrow$
-
-To jointly adapt standard NeRF in large-scale aerial rendering, we propose **Aerial-NeRF**, which enables rendering over 4 times as fast as compared to multiple competitors.
-</div>
-</div>
-
-
-# 🥇 Honors and Awards {#honors}
-- *2026.05* **Excellent Undergraduate Thesis**, for the academic year 2025-2026.
-- *2025.10* **National Scholarship**, for the academic year 2024-2025.
-- *2025.10* **Merit Student Honors**, South China University of Technology, for the academic year 2024-2025. 
-- *2025.09* **Second-Class South China University of Technology Scholarship**, for the academic year 2024-2025.
-- *2024.10* **National Scholarship**, for the academic year 2023-2024.
-- *2024.10* **Merit Student Honors**, South China University of Technology, for the academic year 2023-2024. 
-- *2024.09* **First-Class South China University of Technology Scholarship**, for the academic year 2023-2024.
-- *2024.06* **Third-class Academic Innovation Award**, Future Technology Taihu Innovation Award by Wuxi government. 
-- *2023.10* **Merit Student Honors**, South China University of Technology, for the academic year 2022-2023. 
-- *2023.09* **Third-Class South China University of Technology Scholarship**, for the academic year 2022-2023. 
 
 # 📖 Educations {#educations}
 - *2026.09 - present*, SJTU, Ph.D student.
 - *2022.09 - 2026.06*, SCUT, Undergraduate. 
-
-<!-- # 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 
 # 💻 Professional Experiences {#experiences}
